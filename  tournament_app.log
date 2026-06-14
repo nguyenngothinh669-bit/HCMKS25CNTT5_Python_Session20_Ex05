@@ -1,0 +1,9 @@
+2026-06-14 16:46:57 - INFO - System closed and exited safely.
+2026-06-14 16:48:19 - INFO - User viewed the player market.
+2026-06-14 16:48:47 - INFO - Added 0.0 match points to T101
+2026-06-14 16:48:54 - WARNING - Invest failed - Player  not found
+2026-06-14 16:49:00 - WARNING - Invest failed - Player TX01 not found
+2026-06-14 16:49:09 - WARNING - Invest failed - Player T1010 not found
+2026-06-14 16:49:16 - INFO - Invested 100 tokens into T101
+2026-06-14 16:49:36 - INFO - Withdrawn 1000 tokens from T101. Actual received: 900.0
+2026-06-14 16:49:58 - INFO - System closed and exited safely.
